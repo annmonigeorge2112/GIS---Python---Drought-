@@ -1,0 +1,6 @@
+{
+  "name": "project 1 - GIS Python ann moni",
+  "description": "An interactive tool for regional drought monitoring and severity assessment using multi-temporal satellite data and the Vegetation Condition Index (VCI). Supports step-by-step QGIS & Google Earth Engine GEE workflow simulations, time-series visualization, area statistics, and AI reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
